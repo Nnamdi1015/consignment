@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Items | ReVibe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 flex flex-col md:flex-row min-h-screen">
+    <!-- Use same Sidebar as dashboard... -->
+    <aside class="w-full md:w-64 bg-white border-r p-6">
+        <h1 class="text-2xl font-bold text-indigo-600 mb-8">ReVibe</h1>
+        <nav class="space-y-2">
+            <a href="dashboard.html" class="block p-3 rounded-lg text-slate-600 hover:bg-slate-50">Dashboard</a>
+            <a href="inventory.html" class="block p-3 rounded-lg bg-indigo-50 text-indigo-700 font-bold">My Items</a>
+            <a href="submit.html" class="block p-3 rounded-lg text-slate-600 hover:bg-slate-50">Submit New Item</a>
+            <a href="settings.html" class="block p-3 rounded-lg text-slate-600 hover:bg-slate-50">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 p-6 md:p-12">
+        <div class="flex justify-between items-center mb-8">
+            <h2 class="text-3xl font-bold">My Inventory</h2>
+            <a href="submit.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm">+ Add Item</a>
+        </div>
+
+        <!-- Filters -->
+        <div class="flex space-x-4 mb-6">
+            <button class="bg-white border px-4 py-2 rounded-full text-sm font-medium shadow-sm">All</button>
+            <button class="bg-white border px-4 py-2 rounded-full text-sm font-medium text-slate-500">Live</button>
+            <button class="bg-white border px-4 py-2 rounded-full text-sm font-medium text-slate-500">Sold</button>
+        </div>
+
+        <!-- Item Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Item Card -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80" class="h-48 w-full object-cover">
+                <div class="p-4">
+                    <div class="flex justify-between items-start">
+                        <h4 class="font-bold">Beige Wool Coat</h4>
+                        <span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-1 rounded">Live</span>
+                    </div>
+                    <p class="text-slate-500 text-sm">ZARA • Size M</p>
+                    <p class="text-indigo-600 font-bold mt-2">$85.00</p>
+                </div>
+            </div>
+            <!-- Item Card -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 opacity-75">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" class="h-48 w-full object-cover grayscale">
+                <div class="p-4">
+                    <div class="flex justify-between items-start">
+                        <h4 class="font-bold">Red Sneakers</h4>
+                        <span class="bg-green-100 text-green-700 text-xs px-2 py-1 rounded">Sold</span>
+                    </div>
+                    <p class="text-slate-500 text-sm">Nike • Size 10</p>
+                    <p class="text-slate-400 font-bold mt-2 line-through">$120.00</p>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
